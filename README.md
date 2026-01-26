@@ -1,1 +1,1 @@
-# test1
+fun demo project that shows basic walletconnect style flow and simple ui logic made as a learning experiment using minimal frontend setup
